@@ -1,0 +1,26 @@
+ANÁLISIS DE DATOS EYEGESTURES
+==================================================
+
+Archivo analizado: eyegestures_data_20250919_214930.csv
+Fecha de análisis: 2025-09-19 21:56:44
+
+ESTADÍSTICAS BÁSICAS
+------------------------------
+Total de registros: 1741
+Duración: 117.83 segundos
+FPS promedio: 14.8
+
+TIEMPO DE REACCIÓN
+------------------------------
+Promedio: 67.7 ms
+Mínimo: 16.0 ms
+Máximo: 369.8 ms
+Desviación estándar: 22.3 ms
+
+TARGETS
+------------------------------
+Hits totales: 75
+Targets únicos: 3
+  target_2: 46 hits
+  target_1: 15 hits
+  target_3: 14 hits
