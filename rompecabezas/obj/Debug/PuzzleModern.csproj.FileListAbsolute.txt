@@ -1,0 +1,13 @@
+C:\Users\angel\OneDrive\Documentos\rompecabezas\obj\Debug\PuzzleModern.csprojResolveAssemblyReference.cache
+C:\Users\angel\OneDrive\Documentos\rompecabezas\bin\Debug\PuzzleModern.exe.config
+C:\Users\angel\OneDrive\Documentos\rompecabezas\bin\Debug\PuzzleModern.exe
+C:\Users\angel\OneDrive\Documentos\rompecabezas\bin\Debug\PuzzleModern.pdb
+C:\Users\angel\OneDrive\Documentos\rompecabezas\bin\Debug\mscorlib.dll
+C:\Users\angel\OneDrive\Documentos\rompecabezas\bin\Debug\es\mscorlib.resources.dll
+C:\Users\angel\OneDrive\Documentos\rompecabezas\bin\Debug\normidna.nlp
+C:\Users\angel\OneDrive\Documentos\rompecabezas\bin\Debug\normnfc.nlp
+C:\Users\angel\OneDrive\Documentos\rompecabezas\bin\Debug\normnfd.nlp
+C:\Users\angel\OneDrive\Documentos\rompecabezas\bin\Debug\normnfkc.nlp
+C:\Users\angel\OneDrive\Documentos\rompecabezas\bin\Debug\normnfkd.nlp
+C:\Users\angel\OneDrive\Documentos\rompecabezas\obj\Debug\PuzzleModern.exe
+C:\Users\angel\OneDrive\Documentos\rompecabezas\obj\Debug\PuzzleModern.pdb

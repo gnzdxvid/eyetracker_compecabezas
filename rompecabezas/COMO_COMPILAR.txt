@@ -1,0 +1,51 @@
+🔧 CÓMO COMPILAR EL ROMPECABEZAS KINECT
+========================================
+
+📁 ARCHIVOS DEL PROYECTO:
+- PuzzleModern.cs (código principal)
+- PuzzleModern.csproj (archivo de proyecto)
+- App.config (configuración)
+- Imagenes/ (carpeta con imágenes)
+
+🚀 COMPILAR:
+============
+
+MÉTODO 1 - PowerShell (Recomendado):
+1. Abre PowerShell en esta carpeta
+2. Ejecuta: .\COMO_COMPILAR.bat
+
+MÉTODO 2 - Doble Clic:
+1. Doble clic en COMO_COMPILAR.bat
+
+MÉTODO 3 - Comando Directo:
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe PuzzleModern.csproj /p:Configuration=Debug /verbosity:minimal
+
+🎮 EJECUTAR:
+============
+
+Después de compilar:
+start bin\Debug\PuzzleModern.exe
+
+O doble clic en: bin\Debug\PuzzleModern.exe
+
+✅ REQUISITOS:
+==============
+
+- Windows 10/11
+- .NET Framework 4.8
+- Kinect SDK v1.8
+- Microsoft.Kinect.dll
+
+🎯 CONTROLES:
+=============
+
+- Mano hacia la cámara: Agarrar pieza
+- Mover mano: Mover pieza
+- Espacio: Pausa
+- Mouse: Controles alternativos
+
+¡LISTO! 🎉
+
+
+
+
